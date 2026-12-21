@@ -1,0 +1,26 @@
+{
+  "name": "tvguideapi",
+  "version": "1.0.0",
+  "description": "JavaScript client for the TV Guide API: worldwide TV listings, what is on now, sport on TV and schedule history for 250 countries.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "LICENSE", "CHANGELOG.md"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "whats on tv", "sport on tv", "tv api", "electronic programme guide", "television", "typescript"],
+  "homepage": "https://tvguideapi.com",
+  "repository": { "type": "git", "url": "git+https://github.com/TVGuideAPI-com/javascript-sdk.git" },
+  "bugs": { "url": "https://github.com/TVGuideAPI-com/javascript-sdk/issues", "email": "support@developerdata.net" },
+  "author": "DeveloperData.net (https://developerdata.net)",
+  "license": "MIT",
+  "sideEffects": false
+}
