@@ -14,7 +14,7 @@
   "files": ["src", "README.md", "LICENSE", "CHANGELOG.md"],
   "engines": { "node": ">=18" },
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test test/*.test.js"
   },
   "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "whats on tv", "sport on tv", "tv api", "electronic programme guide", "television", "typescript"],
   "homepage": "https://tvguideapi.com",

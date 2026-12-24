@@ -1,6 +1,5 @@
 # TV Guide API for JavaScript and TypeScript
 
-[![npm](https://img.shields.io/badge/npm-tvguideapi-cb3837)](https://www.npmjs.com/package/tvguideapi)
 [![Node](https://img.shields.io/badge/node-18%2B-339933)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/types-included-3178c6)](src/index.d.ts)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-22c55e)](LICENSE)
@@ -48,7 +47,7 @@ for (const row of await tvg.countryNow('GB')) {
 
 ## Why the TV Guide API
 
-- 250 countries and tens of thousands of channels, from broadcasters' own guides, open XMLTV sources and our own collectors, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
+- 250 countries and tens of thousands of channels, joined to one channel registry. See [coverage by country](https://tvguideapi.com/coverage).
 - Every listing checked against the other feeds for the same channel, with shifted clocks put right and the confidence said on each slot.
 - Programmes joined to their show and episode (season, number, episode name, first air date, cast), so a slot is more than a title.
 - Sport on TV: fixtures found in every country's guides, with every channel showing each match and whether it is live.
