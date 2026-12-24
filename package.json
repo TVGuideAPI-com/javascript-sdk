@@ -19,8 +19,8 @@
   "keywords": ["tv guide", "tv listings", "epg", "xmltv", "tv schedule", "whats on tv", "sport on tv", "tv api", "electronic programme guide", "television", "typescript"],
   "homepage": "https://tvguideapi.com",
   "repository": { "type": "git", "url": "git+https://github.com/TVGuideAPI-com/javascript-sdk.git" },
-  "bugs": { "url": "https://github.com/TVGuideAPI-com/javascript-sdk/issues", "email": "support@developerdata.net" },
-  "author": "DeveloperData.net (https://developerdata.net)",
+  "bugs": { "url": "https://github.com/TVGuideAPI-com/javascript-sdk/issues" },
+  "author": "TV Guide API (https://tvguideapi.com)",
   "license": "MIT",
   "sideEffects": false
 }
