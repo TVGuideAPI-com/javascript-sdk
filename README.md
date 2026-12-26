@@ -121,7 +121,7 @@ await tvg.channelNext('ch_32gwq228', { count: 5 });
 
 // programmes airing live, and new series and season premieres
 await tvg.live({ country: 'GB' });
-await tvg.premieres({ country: 'GB', days: 7 });
+await tvg.premieres({ country: 'GB', date: '2026-12-26' });
 ```
 
 Docs: [country now](https://tvguideapi.com/documentation/countries-country-now), [tonight](https://tvguideapi.com/documentation/countries-country-tonight), [now](https://tvguideapi.com/documentation/now), [next](https://tvguideapi.com/documentation/next), [channel now](https://tvguideapi.com/documentation/channels-id-now), [live](https://tvguideapi.com/documentation/live), [premieres](https://tvguideapi.com/documentation/premieres).
@@ -163,12 +163,13 @@ Docs: [countries](https://tvguideapi.com/documentation/countries), [a country](h
 
 ```js
 // football on TV in the UK this week, with every channel showing each match
-for (const e of await tvg.events({ country: 'GB', sport: 'football', days: 7 })) {
-  const who = await tvg.eventBroadcasts(e.id, { country: 'GB' });
+const week = { from: '2026-12-26', to: '2027-01-02', include: 'broadcasts' };
+for (const e of await tvg.events({ country: 'GB', sport: 'football', ...week })) {
+  console.log(e.start, e.name, e.broadcasts.filter((b) => b.status === 'live').map((b) => b.channel_name));
 }
 
 await tvg.liveEvents({ country: 'US' });
-await tvg.upcomingEvents({ sport: 'basketball' });
+await tvg.upcomingEvents({ country: 'GB', hours: 48 });
 await tvg.sports();
 await tvg.leagues({ sport: 'football' });
 
@@ -190,8 +191,8 @@ await tvg.show(show.id);
 await tvg.showEpisodes(show.id);
 await tvg.showCast(show.id);
 await tvg.showAirings(show.id);   // where and when it airs next, every channel and country
-await tvg.episode('ep_123');
-await tvg.episodeAirings('ep_123');
+await tvg.episode('ep_6mkf54vj');
+await tvg.episodeAirings('ep_6mkf54vj');
 await tvg.networks({ country: 'GB' });
 await tvg.streaming();
 ```
@@ -208,7 +209,7 @@ On the Archive plan, any channel's past schedules over any window of up to 31 da
 await tvg.history('ch_32gwq228', '2015-12-24', '2015-12-26');
 
 // every past airing of a show
-await tvg.showHistory('show_4821');
+await tvg.showHistory('sh_yhtnwyzy', { from: '2026-11-01', to: '2026-11-30' });
 ```
 
 Docs: [channel history](https://tvguideapi.com/documentation/channels-id-history), [show history](https://tvguideapi.com/documentation/shows-id-history). How far back each country goes is on its [coverage page](https://tvguideapi.com/coverage).

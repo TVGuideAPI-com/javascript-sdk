@@ -9,6 +9,6 @@ const state = new URL('./.last-sync', import.meta.url);
 const since = (await readFile(state, 'utf8').catch(() => '')).trim() || new Date(Date.now() - 3600e3).toISOString().slice(0, 19) + 'Z';
 const started = new Date().toISOString().slice(0, 19) + 'Z';
 for await (const change of tvg.paginate('/v1/changes', { since, country: 'GB' })) {
-  console.log(change.change, change.title ?? ''); // apply it to your own store
+  console.log(change.op, change.title ?? ''); // apply it to your own store
 }
 await writeFile(state, started);

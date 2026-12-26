@@ -5,7 +5,7 @@ import { TVGuideAPI, AuthenticationError, UpgradeRequiredError, RateLimitError, 
 const tvg = new TVGuideAPI();
 try {
   const u = await tvg.usage();
-  console.log('Calls today:', u.data?.[0]?.calls_today, 'left this minute:', u.rateLimit.remaining);
+  console.log('Calls today:', u.data.calls_today, 'left this minute:', u.rateLimit.remaining);
   await tvg.countryNow('GB');
 } catch (e) {
   if (e instanceof AuthenticationError) console.log('Key missing or not valid: https://tvguideapi.com/account');
